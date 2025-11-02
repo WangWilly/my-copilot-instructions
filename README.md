@@ -127,3 +127,6 @@ description: "Global rules for documentation"
 ## References
 
 - [github/awesome-copilot](https://github.com/github/awesome-copilot): This is the official, community-driven collection of instructions, prompts, and chat modes for VS Code Copilot. This is the new hub for finding and sharing these customizations.
+- [GitHub Copilot Docs - Custom Instructions](https://code.visualstudio.com/docs/copilot/customization/custom-instructions#_use-instructionsmd-files): The official documentation from Microsoft on how to use custom instructions in VS Code Copilot. It covers the basics and provides examples to get you started.
+- [GitHub Copilot Forum](https://github.com/microsoft/vscode/issues): The official forum for discussing GitHub Copilot features, reporting bugs, and sharing tips. You can find threads about custom instructions and other advanced features here.
+- [GitHub Copilot Docs - Prompt Files](https://code.visualstudio.com/docs/copilot/customization/prompt-files): The official documentation on how to create and use prompt files in VS Code Copilot. It explains the syntax and provides examples of useful prompts.
