@@ -294,6 +294,11 @@ Follow idiomatic Go practices and community standards when writing Go code. Thes
 - Use subtests with `t.Run` for better organization
 - Test both success and error cases
 - Consider using `testify` or similar libraries when they add value, but don't over-complicate simple tests
+- Avoid external dependencies in unit tests; use mocks or fakes when necessary
+- If you need to skip tests conditionally, use `t.Skip()` with a clear reason
+- Try to keep tests fast and isolated
+- Try to achieve high code coverage (possible at least 95% coverage), but prioritize meaningful tests over coverage percentage
+- When the code coverage files are generated, ensure they will be removed after use to avoid clutter (e.g., delete `coverage.out` after processing)
 
 ### Test Helpers
 
